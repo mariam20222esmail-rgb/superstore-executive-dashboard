@@ -24,7 +24,7 @@ st.set_page_config(
 )
 
 # Relative path (no hardcoded local paths) — works locally and on Streamlit Cloud
-DATA_PATH = Path(__file__).parent / "data" / "superstore.csv"
+DATA_PATH = Path(__file__).parent / "superstore.csv"
 
 COLOR_SEQ = ["#2563EB", "#F59E0B", "#10B981", "#EF4444", "#8B5CF6", "#06B6D4"]
 
